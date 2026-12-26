@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Big Data Word Count</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Big Data Word Count</h1>
+        <p>Hadoop MapReduce Simulation</p>
+
+        <h3>Enter Your Text</h3>
+
+        <textarea id="inputText"
+        placeholder="Enter your sentences here...">Big data is interesting
+Big data is useful
+Hadoop is a big data technology</textarea>
+
+        <button onclick="runMapReduce()">Run MapReduce</button>
+
+        <h3>1. Mapper Output</h3>
+        <pre id="mapperOutput">Waiting for input...</pre>
+
+        <h3>2. Shuffle and Sort Output</h3>
+        <pre id="shuffleOutput">Waiting for input...</pre>
+
+        <h3>3. Reducer Output</h3>
+        <pre id="reducerOutput">Waiting for input...</pre>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

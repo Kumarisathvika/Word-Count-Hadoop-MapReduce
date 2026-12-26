@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Big Data - Bar Chart</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f5fa;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            padding: 25px;
+            max-width: 750px;
+            margin: auto;
+            border-radius: 12px;
+        }
+
+        .chart {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-around;
+            height: 300px;
+            border-bottom: 2px solid black;
+            margin-top: 30px;
+        }
+
+        .bar-group {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 15%;
+        }
+
+        .bar {
+            background: #3478db;
+            width: 65%;
+            border-radius: 6px 6px 0 0;
+            color: white;
+            padding-top: 5px;
+        }
+
+        .label {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Big Data Analytics</h1>
+    <h2>Bar Chart - Data Visualization</h2>
+
+    <div class="chart">
+        <div class="bar-group">
+            <div class="bar" style="height:100px">40</div>
+            <div class="label">Jan</div>
+        </div>
+
+        <div class="bar-group">
+            <div class="bar" style="height:150px">60</div>
+            <div class="label">Feb</div>
+        </div>
+
+        <div class="bar-group">
+            <div class="bar" style="height:200px">80</div>
+            <div class="label">Mar</div>
+        </div>
+
+        <div class="bar-group">
+            <div class="bar" style="height:125px">50</div>
+            <div class="label">Apr</div>
+        </div>
+
+        <div class="bar-group">
+            <div class="bar" style="height:250px">100</div>
+            <div class="label">May</div>
+        </div>
+    </div>
+
+    <p>Monthly Data Analysis</p>
+    <a href="index.html">Back to Home</a>
+</div>
+
+</body>
+</html>
